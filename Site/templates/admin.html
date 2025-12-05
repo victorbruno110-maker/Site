@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Admin — Mensagens</h2>
+{% if not dados %}
+  <p class="text-muted">Nenhuma mensagem ainda.</p>
+{% else %}
+  <div class="table-responsive mt-3">
+    <table class="table table-striped">
+      <thead>
+        <tr><th>ID</th><th>Nome</th><th>Email</th><th>Mensagem</th><th>Criado em</th></tr>
+      </thead>
+      <tbody>
+        {% for r in dados %}
+        <tr>
+          <td>{{ r[0] }}</td>
+          <td>{{ r[1] }}</td>
+          <td>{{ r[2] }}</td>
+          <td style="max-width:400px; white-space:pre-wrap;">{{ r[3] }}</td>
+          <td>{{ r[4] }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% endif %}
+{% endblock %}

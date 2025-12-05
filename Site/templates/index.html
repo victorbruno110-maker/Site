@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero py-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <h1 class="display-5 fw-bold">Controle suas finanças com simplicidade</h1>
+      <p class="lead">Organize gastos, planeje metas e acompanhe seu saldo em um só lugar — interface limpa e fácil de usar.</p>
+      <div class="mt-4">
+        <a href="#pricing" class="btn btn-primary btn-lg me-2">Comece grátis</a>
+        <a href="/contato" class="btn btn-outline-secondary btn-lg">Fale conosco</a>
+      </div>
+    </div>
+    <div class="col-md-6 text-center">
+      <!-- Placeholder visual -->
+      <div class="mock-phone mx-auto">
+        <div class="screen p-3">
+          <h5 class="text-center">Visão geral</h5>
+          <p class="text-center small">Saldo, despesas e receitas</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="mt-5">
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Lançamentos fáceis</h5>
+          <p class="card-text">Registre receitas e despesas em segundos e categorize automaticamente.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Relatórios</h5>
+          <p class="card-text">Gráficos e relatórios mensais para tomar decisões melhores.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Metas</h5>
+          <p class="card-text">Crie metas de economia e acompanhe o progresso visualmente.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="mt-5">
+  <div class="text-center mb-4">
+    <h2>Planos</h2>
+    <p class="text-muted">Escolha o plano que combina com você</p>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card border-primary h-100">
+        <div class="card-body text-center">
+          <h5 class="card-title">Grátis</h5>
+          <p class="display-6 fw-bold">R$ 0</p>
+          <ul class="list-unstyled">
+            <li>Controles básicos</li>
+            <li>Relatórios simples</li>
+            <li>Suporte por email</li>
+          </ul>
+          <a class="btn btn-outline-primary">Começar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div class="card-body text-center">
+          <h5 class="card-title">Essencial</h5>
+          <p class="display-6 fw-bold">R$ 9,90/mês</p>
+          <ul class="list-unstyled">
+            <li>Sincronização automática</li>
+            <li>Relatórios avançados</li>
+            <li>Suporte prioritário</li>
+          </ul>
+          <a class="btn btn-primary">Assinar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 border-success">
+        <div class="card-body text-center">
+          <h5 class="card-title">Pro</h5>
+          <p class="display-6 fw-bold">R$ 19,90/mês</p>
+          <ul class="list-unstyled">
+            <li>Multi-contas</li>
+            <li>Exportar dados</li>
+            <li>Integrações</li>
+          </ul>
+          <a class="btn btn-success">Assinar Pro</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
